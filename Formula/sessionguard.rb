@@ -4,6 +4,8 @@ class Sessionguard < Formula
   version "0.11.1"
   license "MIT"
 
+  deprecate! date: "2026-12-08", because: :repo_archived
+
   on_macos do
     on_arm do
       url "https://github.com/PilotDevo/sessionguard/releases/download/v#{version}/sessionguard-aarch64-apple-darwin.tar.gz"
@@ -22,6 +24,14 @@ class Sessionguard < Formula
 
   def install
     bin.install "sessionguard"
+  end
+
+  def caveats
+    <<~EOS
+      SessionGuard is archived and unmaintained. Do not use it with Codex:
+      its Codex re-key leaves Codex's session index out of sync.
+      See https://github.com/PilotDevo/sessionguard#readme
+    EOS
   end
 
   test do

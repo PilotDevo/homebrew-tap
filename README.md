@@ -13,4 +13,4 @@ brew install sessionguard
 
 | Formula | Description |
 |---------|-------------|
-| `sessionguard` | System-level daemon that keeps AI coding sessions intact when projects move |
+| `sessionguard` | **Deprecated (archived upstream 2026-12-08); do not use with Codex.** System-level daemon that keeps AI coding sessions intact when projects move |
